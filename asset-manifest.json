@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/az104-quiz/static/css/main.dbe42616.css",
+    "main.js": "/az104-quiz/static/js/main.6554597b.js",
+    "static/js/453.588d73d1.chunk.js": "/az104-quiz/static/js/453.588d73d1.chunk.js",
+    "index.html": "/az104-quiz/index.html",
+    "main.dbe42616.css.map": "/az104-quiz/static/css/main.dbe42616.css.map",
+    "main.6554597b.js.map": "/az104-quiz/static/js/main.6554597b.js.map",
+    "453.588d73d1.chunk.js.map": "/az104-quiz/static/js/453.588d73d1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dbe42616.css",
+    "static/js/main.6554597b.js"
+  ]
+}
