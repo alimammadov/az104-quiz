@@ -70,8 +70,8 @@ We welcome:
 ### Setup
 
 \`\`\`bash
-git clone https://github.com/<your-repo>/az104-exam-portal.git
-cd az104-exam-portal
+git clone https://github.com/<your-repo>/az104-quiz.git
+cd az104-quiz
 npm install
 npm run dev
 \`\`\`
